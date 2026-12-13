@@ -1,4 +1,4 @@
-const CACHE='shirogiri-horror-v2.0.0';
+const CACHE='shirogiri-horror-v2.0.1';
 const BASE=new URL('./',self.location.href);
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(x=>new URL(x,BASE).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
